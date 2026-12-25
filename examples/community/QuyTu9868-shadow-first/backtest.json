@@ -31,7 +31,7 @@
   ],
   "data": [
     {
-      "catalogPath": "examples/community/QuyTu9868-shadow-first/data/catalog",
+      "catalogPath": "data/shadow-first/catalog",
       "dataKind": "bars",
       "candleSeries": "bx-candle:v2/BINANCE/BTCUSDT/hour/1/last/provider"
     }
@@ -56,5 +56,5 @@
   ],
   "start": "2024-01-01T01:00:00Z",
   "end": "2026-12-01T00:00:00Z",
-  "outputDirectory": "examples/community/QuyTu9868-shadow-first/reports"
+  "outputDirectory": "data/shadow-first/reports"
 }
