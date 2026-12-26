@@ -1,0 +1,408 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Bytex.Core -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Core/bin/Debug/net10.0/Bytex.Core.dll
+  Bytex.Data -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Data/bin/Debug/net10.0/Bytex.Data.dll
+  Bytex.Backtest -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Backtest/bin/Debug/net10.0/Bytex.Backtest.dll
+  Bytex.Live -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/bin/Debug/net10.0/Bytex.Live.dll
+  Bytex.Adapters.Okx -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Okx/bin/Debug/net10.0/Bytex.Adapters.Okx.dll
+  Bytex.Adapters.Gate -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Gate/bin/Debug/net10.0/Bytex.Adapters.Gate.dll
+  Bytex.Adapters.Bybit -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/bin/Debug/net10.0/Bytex.Adapters.Bybit.dll
+  Bytex.Adapters.Tardis -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Tardis/bin/Debug/net10.0/Bytex.Adapters.Tardis.dll
+  Bytex.Adapters.Bitget -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bitget/bin/Debug/net10.0/Bytex.Adapters.Bitget.dll
+  Bytex.Adapters.Kraken -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Kraken/bin/Debug/net10.0/Bytex.Adapters.Kraken.dll
+  Bytex.Adapters.Hyperliquid -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Hyperliquid/bin/Debug/net10.0/Bytex.Adapters.Hyperliquid.dll
+  Bytex.Adapters.Databento -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Databento/bin/Debug/net10.0/Bytex.Adapters.Databento.dll
+  Bytex.Adapters.Kucoin -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Kucoin/bin/Debug/net10.0/Bytex.Adapters.Kucoin.dll
+  Bytex.Adapters.Binance -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/bin/Debug/net10.0/Bytex.Adapters.Binance.dll
+  Bytex.Adapters.Tests -> /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll
+Test run for /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/bin/Debug/net10.0/Bytex.Adapters.Tests.dll (.NETCoreApp,Version=v10.0)
+VSTest version 18.0.2 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.3+b1b99bdeb3 (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.23]   Discovering: Bytex.Adapters.Tests
+[xUnit.net 00:00:00.89]   Discovered:  Bytex.Adapters.Tests
+[xUnit.net 00:00:00.96]   Starting:    Bytex.Adapters.Tests
+  Passed Bytex.Adapters.Tests.Gate.GateRecordedDataTests.Delivery_tickers_retain_the_message_envelope_time [34 ms]
+  Passed Bytex.Adapters.Tests.Gate.GateVenueTests.A_delivery_refusal_that_names_its_reason_detail_is_still_read [176 ms]
+  Passed Bytex.Adapters.Tests.Kraken.KrakenRecordedTests.An_unresolved_fill_can_be_redelivered_after_order_adoption_once [195 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidRecordedTests.Context_interest_outlives_the_first_unsubscribe [20 ms]
+  Passed Bytex.Adapters.Tests.Bybit.BybitVenueAndInstrumentTests.A_dated_linear_contract_is_a_future_with_launch_and_delivery_times [40 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidRecordedTests.A_repeated_snapshot_delivers_only_new_trade_ids_including_simultaneous_executions [53 ms]
+  Passed Bytex.Adapters.Tests.Binance.BinanceDataClientStreamTests.The_mark_stream_outlives_individual_subscribers [337 ms]
+  Passed Bytex.Adapters.Tests.Okx.OkxDataClientTests.A_keep_alive_answer_is_the_bare_word_pong_and_is_not_parsed_as_json [90 ms]
+  Passed Bytex.Adapters.Tests.Bybit.BybitInverseAndOptionTests.An_options_quotes_are_subscribed_on_the_tickers_topic_because_orderbook_1_delivers_nothing [65 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "order/cloid", packed: "83a474797065a56f72646572a66f72646572739187a16105a1"···) [7 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "order/asset-233", packed: "83a474797065a56f72646572a66f72646572739186a161cce9"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "cancel", packed: "82a474797065a663616e63656ca763616e63656c739182a161"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "cancelByCloid", packed: "82a474797065ad63616e63656c4279436c6f6964a763616e63"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "order", packed: "83a474797065a56f72646572a66f72646572739186a16100a1"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "updateLeverage/cross", packed: "84a474797065ae7570646174654c65766572616765a5617373"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "updateLeverage/isolated", packed: "84a474797065ae7570646174654c65766572616765a5617373"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "order/trigger", packed: "83a474797065a56f72646572a66f72646572739186a16100a1"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "modify", packed: "83a474797065a66d6f64696679a36f6964ce075bcd15a56f72"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.Every_action_packs_to_the_bytes_the_live_venue_recovered_from(name: "cancel/large-oid", packed: "82a474797065a663616e63656ca763616e63656c739182a161"···) [< 1 ms]
+  Passed Bytex.Adapters.Tests.Hyperliquid.HyperliquidSigningTests.The_digest_is_the_one_the_live_venue_recovered_a_signer_from [3 ms]
+  Passed Bytex.Adapters.Tests.Kucoin.KucoinFuturesTests.A_contract_with_a_delivery_date_is_not_published_as_a_perpetual [30 ms]
+[xUnit.net 00:00:01.61]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-spot", venue: "BINANCE") [FAIL]
+[xUnit.net 00:00:01.61]       Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+[xUnit.net 00:00:01.61]         "code": 0,
+[xUnit.net 00:00:01.61]         "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+[xUnit.net 00:00:01.61]       }
+[xUnit.net 00:00:01.61]       Stack Trace:
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs(578,0): at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct)
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs(32,0): at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:00:01.62]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:00:01.62]         --- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Tardis.TardisDataClientTests.Live_subscriptions_are_refused_because_tardis_is_historical_only [11 ms]
+  Passed Bytex.Adapters.Tests.Gate.GateHistoryTests.A_delivery_row_reads_the_same_way_without_the_two_fields_it_lacks [31 ms]
+  Passed Bytex.Adapters.Tests.Tardis.TardisDataClientTests.A_live_subscription_is_refused_outright_so_there_is_never_one_to_undo [8 ms]
+  Passed Bytex.Adapters.Tests.Gate.GateDataClientTests.Delivery_refuses_unavailable_intervals_before_subscription(method: Day) [40 ms]
+  Passed Bytex.Adapters.Tests.Gate.GateDataClientTests.Delivery_refuses_unavailable_intervals_before_subscription(method: Minute) [6 ms]
+  Passed Bytex.Adapters.Tests.Gate.GateDataClientTests.A_delivery_candle_closes_on_the_arrival_of_the_next_one [21 ms]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-spot", venue: "BINANCE") [412 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs:line 578
+   at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs:line 32
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "gate-futures", venue: "GATE") [1 s]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kraken-futures", venue: "KRAKEN") [612 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kraken-spot", venue: "KRAKEN") [420 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kucoin-futures", venue: "KUCOIN") [827 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bitget-usdt", venue: "BITGET") [1 m 33 s]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-swap", venue: "OKX") [11 s]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "gate-spot", venue: "GATE") [1 s]
+[xUnit.net 00:01:51.53]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-usdm", venue: "BINANCE") [FAIL]
+[xUnit.net 00:01:51.53]       Bytex.Live.Network.VenueHttpException : GET /fapi/v1/exchangeInfo returned 451: {
+[xUnit.net 00:01:51.53]         "code": 0,
+[xUnit.net 00:01:51.53]         "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+[xUnit.net 00:01:51.53]       }
+[xUnit.net 00:01:51.53]       Stack Trace:
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs(578,0): at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs(32,0): at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:51.53]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:01:51.53]         --- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-usdm", venue: "BINANCE") [304 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /fapi/v1/exchangeInfo returned 451: {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs:line 578
+   at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs:line 32
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "okx-spot", venue: "OKX") [543 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bitget-spot", venue: "BITGET") [539 ms]
+[xUnit.net 00:01:53.31]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-coinm", venue: "BINANCE") [FAIL]
+[xUnit.net 00:01:53.31]       Bytex.Live.Network.VenueHttpException : GET /dapi/v1/exchangeInfo returned 451: {
+[xUnit.net 00:01:53.31]         "code": 0,
+[xUnit.net 00:01:53.31]         "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+[xUnit.net 00:01:53.31]       }
+[xUnit.net 00:01:53.31]       Stack Trace:
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs(578,0): at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs(32,0): at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:53.31]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:01:53.31]         --- End of stack trace from previous location ---
+[xUnit.net 00:01:53.60]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-spot", venue: "BYBIT") [FAIL]
+[xUnit.net 00:01:53.60]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=spot&limit=1000 returned 403: {
+[xUnit.net 00:01:53.60]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:01:53.60]       }
+[xUnit.net 00:01:53.60]       Stack Trace:
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:53.60]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:01:53.60]         --- End of stack trace from previous location ---
+[xUnit.net 00:01:53.85]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-linear", venue: "BYBIT") [FAIL]
+[xUnit.net 00:01:53.85]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+[xUnit.net 00:01:53.85]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:01:53.85]       }
+[xUnit.net 00:01:53.85]       Stack Trace:
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:53.85]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:01:53.85]         --- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "binance-coinm", venue: "BINANCE") [692 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /dapi/v1/exchangeInfo returned 451: {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs:line 578
+   at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs:line 32
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-spot", venue: "BYBIT") [290 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=spot&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-linear", venue: "BYBIT") [249 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "kucoin-spot", venue: "KUCOIN") [520 ms]
+[xUnit.net 00:01:55.02]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-inverse", venue: "BYBIT") [FAIL]
+[xUnit.net 00:01:55.02]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=inverse&limit=1000 returned 403: {
+[xUnit.net 00:01:55.02]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:01:55.02]       }
+[xUnit.net 00:01:55.02]       Stack Trace:
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:55.02]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(99,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue)
+[xUnit.net 00:01:55.02]         --- End of stack trace from previous location ---
+[xUnit.net 00:01:55.03]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "bybit-linear") [FAIL]
+[xUnit.net 00:01:55.03]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+[xUnit.net 00:01:55.03]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:01:55.03]       }
+[xUnit.net 00:01:55.03]       Stack Trace:
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(143,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(String family)
+[xUnit.net 00:01:55.03]         --- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "hyperliquid", venue: "HYPERLIQUID") [380 ms]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(family: "bybit-inverse", venue: "BYBIT") [268 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=inverse&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.What_a_venue_lists_still_has_the_fields_the_recordings_assert(String family, String venue) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 99
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "bitget-usdt") [1 ms]
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "bybit-linear") [< 1 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 143
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "gate-futures") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "hyperliquid") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "kucoin-futures") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_derivative_family_still_publishes_what_it_requires(family: "okx-swap") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "gate-futures") [1 ms]
+[xUnit.net 00:01:55.03]     Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "bybit-linear") [FAIL]
+[xUnit.net 00:01:55.03]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+[xUnit.net 00:01:55.03]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:01:55.03]       }
+[xUnit.net 00:01:55.03]       Stack Trace:
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(85,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family)
+[xUnit.net 00:01:55.03]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs(171,0): at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(String family)
+[xUnit.net 00:01:55.03]         --- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "bybit-linear") [< 1 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.LoadOnceAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 85
+   at Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveInstrumentShapeTests.cs:line 171
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "hyperliquid") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "okx-swap") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "bitget-usdt") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveInstrumentShapeTests.A_venue_that_publishes_a_leverage_ceiling_still_puts_it_on_the_instrument(family: "kucoin-futures") [< 1 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "okx-swap") [11 s]
+[xUnit.net 00:02:07.51]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "binance-spot") [FAIL]
+[xUnit.net 00:02:07.51]       Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+[xUnit.net 00:02:07.51]         "code": 0,
+[xUnit.net 00:02:07.51]         "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+[xUnit.net 00:02:07.51]       }
+[xUnit.net 00:02:07.51]       Stack Trace:
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs(578,0): at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct)
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs(32,0): at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(42,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end)
+[xUnit.net 00:02:07.51]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(202,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(String family)
+[xUnit.net 00:02:07.51]         --- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "kraken-spot") [421 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "hyperliquid") [638 ms]
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "binance-spot") [278 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs:line 578
+   at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs:line 32
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 42
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 202
+--- End of stack trace from previous location ---
+[xUnit.net 00:02:07.75]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "bybit-linear") [FAIL]
+[xUnit.net 00:02:07.75]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+[xUnit.net 00:02:07.75]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:02:07.75]       }
+[xUnit.net 00:02:07.75]       Stack Trace:
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(51,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end)
+[xUnit.net 00:02:07.75]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(202,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(String family)
+[xUnit.net 00:02:07.75]         --- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "bybit-linear") [242 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 51
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 202
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "gate-futures") [1 s]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "bitget-usdt") [1 m 33 s]
+[xUnit.net 00:03:44.68]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "binance-spot") [FAIL]
+[xUnit.net 00:03:44.68]       Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+[xUnit.net 00:03:44.68]         "code": 0,
+[xUnit.net 00:03:44.68]         "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+[xUnit.net 00:03:44.68]       }
+[xUnit.net 00:03:44.68]       Stack Trace:
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs(578,0): at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs(32,0): at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(42,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(189,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.WindowAsync(String family)
+[xUnit.net 00:03:44.68]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(164,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(String family)
+[xUnit.net 00:03:44.68]         --- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.A_candle_still_has_the_shape_the_recordings_assert(family: "kucoin-spot") [595 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "hyperliquid") [565 ms]
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "binance-spot") [298 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /api/v3/exchangeInfo returned 451: {
+  "code": 0,
+  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error."
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Binance.BinanceHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceCommon.cs:line 578
+   at Bytex.Adapters.Binance.BinanceInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Binance/BinanceInstrumentProvider.cs:line 32
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 42
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.WindowAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 189
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 164
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "kraken-spot") [509 ms]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "okx-swap") [11 s]
+[xUnit.net 00:03:56.78]     Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "bybit-linear") [FAIL]
+[xUnit.net 00:03:56.78]       Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+[xUnit.net 00:03:56.78]           error:The Amazon CloudFront distribution is configured to block access from your country
+[xUnit.net 00:03:56.78]       }
+[xUnit.net 00:03:56.78]       Stack Trace:
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(324,0): at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs(293,0): at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(500,0): at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs(708,0): at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(51,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(189,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.WindowAsync(String family)
+[xUnit.net 00:03:56.78]         /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs(164,0): at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(String family)
+[xUnit.net 00:03:56.78]         --- End of stack trace from previous location ---
+  Failed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "bybit-linear") [354 ms]
+  Error Message:
+   Bytex.Live.Network.VenueHttpException : GET /v5/market/instruments-info?category=linear&limit=1000 returned 403: {
+    error:The Amazon CloudFront distribution is configured to block access from your country
+}
+  Stack Trace:
+     at Bytex.Live.Network.HttpClientWrapper.RetryDelay(HttpResponseMessage response, VenueHttpException error, Int32 attempt) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 324
+   at Bytex.Live.Network.HttpClientWrapper.SendAsync(HttpMethod method, String path, IReadOnlyDictionary`2 query, HttpContent body, IReadOnlyDictionary`2 headers, Int32 weight, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Live/Network/HttpClientWrapper.cs:line 293
+   at Bytex.Adapters.Bybit.BybitHttp.GetPublicAsync(String path, IReadOnlyDictionary`2 query, CancellationToken ct) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 500
+   at Bytex.Adapters.Bybit.BybitInstrumentProvider.LoadAllAsync(CancellationToken ct, IReadOnlyDictionary`2 filters) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/src/Bytex.Adapters.Bybit/BybitCommon.cs:line 708
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.FetchAsync(String family, DateTimeOffset start, DateTimeOffset end) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 51
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.WindowAsync(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 189
+   at Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(String family) in /tmp/claude-0/s/998092249032/scratchpad/report/repo/tests/Bytex.Adapters.Tests/Live/LiveHistoryShapeTests.cs:line 164
+--- End of stack trace from previous location ---
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "gate-futures") [1 s]
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "kucoin-spot") [653 ms]
+[xUnit.net 00:05:32.86]   Finished:    Bytex.Adapters.Tests
+  Passed Bytex.Adapters.Tests.Live.LiveHistoryShapeTests.The_last_bar_of_a_window_is_the_one_that_opens_at_its_end(family: "bitget-usdt") [1 m 33 s]
+
+Test Run Failed.
+Total tests: 72
+     Passed: 60
+     Failed: 12
+ Total time: 5.5620 Minutes
+VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project.
